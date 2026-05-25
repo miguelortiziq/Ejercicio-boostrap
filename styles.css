@@ -1,0 +1,64 @@
+*{
+    padding:10px;
+    margin:5px;
+}
+
+#principal {
+    background-image: url(https://previews.123rf.com/images/seamartini/seamartini1607/seamartini160700051/59261795-takeaway-fast-food-burgers-background-for-cafe-menu-design-usage-with-seamless-pattern-of-hamburgers.jpg);
+    background-size: cover;
+}
+
+.titulo {
+    margin: auto;
+    text-align: center;
+    background-color: blanchedalmond;
+    width: 567px;
+    height: 60px;
+    font: 35px zapfino, serif;
+}
+
+.carrusel {
+    border-radius: 60px;
+    width: 800px;
+    height: 400px;
+    margin: auto;
+}
+
+h5{
+    font-size: 35px;
+    color: black;          
+  -webkit-text-stroke: 1.5px white;
+}
+
+p {
+    font-size: 35px;
+    color: white;          
+  -webkit-text-stroke: 1.5px black;
+}
+
+img {
+    box-sizing: border-box;
+    border-radius: 60px;
+    width: 700px;
+    height: 400px;
+}
+
+h2 {
+    text-align: center;
+
+}
+
+.text{
+     color: white;          
+  -webkit-text-stroke: 1.5px black;
+}
+
+#centro{
+    text-align: center;
+    margin:auto;
+}
+
+button:hover{
+
+    border-radius: 30px;
+}
